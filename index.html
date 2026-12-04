@@ -3,17 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>王者本命英雄测试 - 测测你最像谁</title>
-    <meta name="description" content="10道题精准测出你的王者荣耀本命英雄，看看你最契合哪位英雄的性格与操作！">
+    <title>王者本命英雄测试 - King of Glory Hero Quiz</title>
+    <meta name="description" content="10道题精准测出你的王者荣耀本命英雄，支持中英双语。Find your King of Glory main hero with 10 questions. Bilingual support.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- 语言切换按钮 (固定右上角) -->
+    <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
+
     <!-- 封面页面 -->
     <div class="container" id="cover-screen">
-        <h1>王者本命英雄测试</h1>
-        <p>通过 10 道有趣的灵魂拷问，<br>测测你最契合哪位王者英雄？</p>
-        <button class="btn-primary" onclick="startGame()">进入测试</button>
+        <h1 id="cover-title">王者本命英雄测试</h1>
+        <p id="cover-desc">通过 10 道有趣的灵魂拷问，<br>测测你最契合哪位王者英雄？</p>
+        <button class="btn-primary" id="start-btn" onclick="startGame()">进入测试</button>
     </div>
 
     <!-- 答题页面 -->
@@ -27,11 +30,11 @@
 
     <!-- 结果页面 -->
     <div class="container hidden" id="result-screen">
-        <h2>你的本命英雄是</h2>
-        <img id="result-image" src="" alt="英雄图片">
+        <h2 id="result-title">你的本命英雄是</h2>
+        <img id="result-image" src="" alt="Hero Image">
         <h1 id="result-hero-name" style="color: #007bff; margin-top: 10px;">英雄名字</h1>
         <p id="result-desc" class="desc-box"></p>
-        <button class="btn-primary" onclick="location.reload()">再测一次</button>
+        <button class="btn-primary" id="restart-btn" onclick="location.reload()">再测一次</button>
     </div>
 
     <script src="script.js"></script>
